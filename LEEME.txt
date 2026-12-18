@@ -1,0 +1,3 @@
+GRUPO VAROJ V4 — Netlify
+Subir el ZIP descomprimido. Activar detección de formularios en Netlify y volver a desplegar. Configurar notificaciones de trade-inquiry y probar envío real. La respuesta automática por correo requiere configuración adicional. No se ha probado el servidor.
+Antes de publicar: confirmar dominio y establecer canonical, hreflang, sitemap y URL absoluta OG; confirmar WhatsApp, pin de mapas, redes sociales (CONFIG en app.js), autorización de marcas y fotos profesionales de café, cardamomo y aguacate; confirmar especificaciones, certificaciones y condiciones comerciales. No se inventaron datos. El catálogo complementario se presenta sin volantes. Se conserva el logo original. Redes ocultas hasta contar con enlaces oficiales. 
