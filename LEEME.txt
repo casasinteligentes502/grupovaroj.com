@@ -1,3 +1,22 @@
-GRUPO VAROJ V4 — Netlify
-Subir el ZIP descomprimido. Activar detección de formularios en Netlify y volver a desplegar. Configurar notificaciones de trade-inquiry y probar envío real. La respuesta automática por correo requiere configuración adicional. No se ha probado el servidor.
-Antes de publicar: confirmar dominio y establecer canonical, hreflang, sitemap y URL absoluta OG; confirmar WhatsApp, pin de mapas, redes sociales (CONFIG en app.js), autorización de marcas y fotos profesionales de café, cardamomo y aguacate; confirmar especificaciones, certificaciones y condiciones comerciales. No se inventaron datos. El catálogo complementario se presenta sin volantes. Se conserva el logo original. Redes ocultas hasta contar con enlaces oficiales. 
+GRUPO VAROJ, S.A.   /   SITIO BILINGÜE V13
+
+VISTA LOCAL
+Descomprima todo el paquete. Abra index.html para español o en.html para inglés. Mantenga la carpeta assets en el mismo nivel que ambos archivos.
+
+PORTADA
+El vuelo en la portada dura 18 segundos y se repite. Son tres fragmentos del recorrido aéreo original. El control circular permite pausar y reanudar. Si el dispositivo limita la reproducción automática o tiene activada la reducción de movimiento, use Reproducir. “Ver vuelo completo” abre el recorrido de 2 minutos y 37 segundos y da acceso a los otros seis videos. La imagen de la portada anterior se conserva en Trabajo en el campo.
+
+ARCHIVOS
+Para publicar la versión completa, coloque el contenido del ZIP en la raíz del sitio, con index.html junto a en.html. LEEME.txt es solo una guía y se puede dejar fuera del servidor.
+
+MÚSICA DE FONDO V15
+Las Chiapanecas — Alejandro Nuricumbo. Audio aportado por el usuario, convertido a MP3 e incluido en assets/audio/chiapanecas-marimba.mp3. Fuente: https://commons.wikimedia.org/wiki/File:Chiapanecas_marimba.ogg
+La música se repite mientras se reproduce el vuelo de portada. Si el navegador bloquea el sonido automático, pulse la nota musical. No hay reproductor externo.
+
+CONTENIDO
+La fotografía anterior de la portada y algunas fichas de fruta son adaptaciones de las fotos recibidas. Café y cardamomo usan ilustraciones botánicas. Los siete videos completos se cargan bajo demanda. Las descripciones, el orden y los encuadres se administran en galeria.js. Los productos y los datos comerciales están en app.js.
+
+CONTACTO Y COMPROBACIÓN
+La configuración de contacto está en CONFIG dentro de app.js. Se conservan el teléfono, el correo, las rutas de mapas, el acceso a WhatsApp y la visibilidad de redes sociales de la V5.
+El formulario trade-inquiry conserva la integración con Netlify Forms. En Netlify, active la detección de formularios, despliegue el paquete, configure las notificaciones y pruebe una consulta real. En GitHub Pages u otro alojamiento estático, el botón de envío del formulario requiere un servicio receptor. Se conservan los accesos a WhatsApp y correo. Las pruebas locales no envían mensajes.
+Al publicar, revise el dominio, la vista previa de los enlaces compartidos, los datos de contacto y la ubicación, y valide las presentaciones comerciales con la empresa.
